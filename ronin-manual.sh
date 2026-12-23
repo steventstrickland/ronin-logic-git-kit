@@ -53,7 +53,7 @@ collect_commands() {
         if [ -L "$BIN_DIR/$cmd" ]; then
             target=$(readlink "$BIN_DIR/$cmd" 2>/dev/null || true)
             if [ "$target" = "$script" ]; then
-                link_status="linked -> $BIN_DIR/$cmd"
+                link_status="linked -> ~${BIN_DIR#"$HOME"}/$cmd"
             else
                 link_status="symlinked elsewhere ($target)"
             fi
