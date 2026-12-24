@@ -29,3 +29,8 @@ build/ronin_katana: src/main.c $(GEN_HEADERS)
 
 clean:
 	rm -rf build assets/gen
+
+.PHONY: copilot-patch
+copilot-patch: doc-check
+	@git status --short
+	@git diff --stat
