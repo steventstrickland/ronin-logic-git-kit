@@ -70,3 +70,5 @@ if [ ! -f "$TARGET/README.md" ]; then
 # $NAME
 
 Forge Ronin Studio project scaffolded with ronin-init.
+EOF
+fi
