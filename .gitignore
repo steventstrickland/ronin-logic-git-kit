@@ -1,1 +1,4 @@
-MANUAL.html
+build/
+assets/gen/
+*.bak
+*.swp
